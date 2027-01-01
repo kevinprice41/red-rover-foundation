@@ -1,0 +1,296 @@
+<mxfile host="Electron" pages="3">
+  <diagram name="Reference Architecture" id="acMjJSA9YSULuujWRqTM">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ZSlVvcGhu1inLHU642v4-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="320" width="720" x="30" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Foundation Applications" vertex="1">
+          <mxGeometry height="30" width="140" x="40" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-33" edge="1" parent="1" source="ZSlVvcGhu1inLHU642v4-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ZSlVvcGhu1inLHU642v4-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-34" edge="1" parent="1" source="ZSlVvcGhu1inLHU642v4-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ZSlVvcGhu1inLHU642v4-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-35" edge="1" parent="1" source="ZSlVvcGhu1inLHU642v4-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ZSlVvcGhu1inLHU642v4-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Foundation Interface Application&lt;br&gt;(Product Requirements, Design, Architecture, Development Interface)" vertex="1">
+          <mxGeometry height="60" width="630" x="90" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Red Rover Hub" vertex="1">
+          <mxGeometry height="60" width="120" x="90" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-36" edge="1" parent="1" source="ZSlVvcGhu1inLHU642v4-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ZSlVvcGhu1inLHU642v4-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-37" edge="1" parent="1" source="ZSlVvcGhu1inLHU642v4-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ZSlVvcGhu1inLHU642v4-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Red Rover Graph" vertex="1">
+          <mxGeometry height="60" width="120" x="340" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-39" edge="1" parent="1" source="ZSlVvcGhu1inLHU642v4-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ZSlVvcGhu1inLHU642v4-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-40" connectable="0" parent="ZSlVvcGhu1inLHU642v4-39" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Content and registry" vertex="1">
+          <mxGeometry relative="1" x="0.1" y="4" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Red Rover Agent Harness" vertex="1">
+          <mxGeometry height="60" width="120" x="600" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Data Lake" vertex="1">
+          <mxGeometry height="60" width="290" x="90" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="ClickHouse" vertex="1">
+          <mxGeometry height="60" width="290" x="430" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="320" width="720" x="40" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Client Applications" vertex="1">
+          <mxGeometry height="30" width="140" x="40" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-25" edge="1" parent="1" source="ZSlVvcGhu1inLHU642v4-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ZSlVvcGhu1inLHU642v4-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-27" edge="1" parent="1" source="ZSlVvcGhu1inLHU642v4-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;shape=flexArrow;" target="ZSlVvcGhu1inLHU642v4-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Product Discovery and Requirements" vertex="1">
+          <mxGeometry height="60" width="350" x="40" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-26" edge="1" parent="1" source="ZSlVvcGhu1inLHU642v4-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ZSlVvcGhu1inLHU642v4-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Product Design" vertex="1">
+          <mxGeometry height="60" width="350" x="450" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-29" edge="1" parent="1" source="ZSlVvcGhu1inLHU642v4-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;shape=flexArrow;" target="ZSlVvcGhu1inLHU642v4-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-48" edge="1" parent="1" source="ZSlVvcGhu1inLHU642v4-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ZSlVvcGhu1inLHU642v4-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;rotation=90;" value="Product Architecture" vertex="1">
+          <mxGeometry height="60" width="350" x="735" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-30" edge="1" parent="1" source="ZSlVvcGhu1inLHU642v4-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;shape=flexArrow;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="910" y="750" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-43" edge="1" parent="1" source="ZSlVvcGhu1inLHU642v4-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ZSlVvcGhu1inLHU642v4-42">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-50" edge="1" parent="1" source="ZSlVvcGhu1inLHU642v4-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ZSlVvcGhu1inLHU642v4-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;rotation=90;" value="Technical Design" vertex="1">
+          <mxGeometry height="60" width="270" x="775" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-44" edge="1" parent="1" source="ZSlVvcGhu1inLHU642v4-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ZSlVvcGhu1inLHU642v4-42">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1100" y="610" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-47" edge="1" parent="1" source="ZSlVvcGhu1inLHU642v4-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.75;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ZSlVvcGhu1inLHU642v4-45">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1010" y="1145" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;rotation=90;" value="Development / Build / Test" vertex="1">
+          <mxGeometry height="60" width="270" x="775" y="865" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-32" edge="1" parent="1" source="ZSlVvcGhu1inLHU642v4-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;shape=flexArrow;" target="ZSlVvcGhu1inLHU642v4-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-46" edge="1" parent="1" source="ZSlVvcGhu1inLHU642v4-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ZSlVvcGhu1inLHU642v4-45">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Deployment" vertex="1">
+          <mxGeometry height="60" width="350" x="410" y="970" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Operations and Security" vertex="1">
+          <mxGeometry height="60" width="300" x="40" y="970" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="ClickHouse" vertex="1">
+          <mxGeometry height="60" width="220" x="300" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Data Lake" vertex="1">
+          <mxGeometry height="60" width="200" x="80" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Transactional Persistence" vertex="1">
+          <mxGeometry height="60" width="190" x="540" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Client Product 1" vertex="1">
+          <mxGeometry height="60" width="120" x="80" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Client Product 2" vertex="1">
+          <mxGeometry height="60" width="120" x="250" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Client Product 3" vertex="1">
+          <mxGeometry height="60" width="120" x="410" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Client Product 4" vertex="1">
+          <mxGeometry height="60" width="120" x="565" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-28" edge="1" parent="1" source="ZSlVvcGhu1inLHU642v4-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.08;entryY=1.067;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;shape=flexArrow;" target="ZSlVvcGhu1inLHU642v4-13">
+          <mxGeometry relative="1" x="0.0003" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-31" edge="1" parent="1" source="ZSlVvcGhu1inLHU642v4-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.997;entryY=0.633;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;shape=flexArrow;" target="ZSlVvcGhu1inLHU642v4-16">
+          <mxGeometry relative="1" x="-0.0002" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-38" edge="1" parent="1" source="ZSlVvcGhu1inLHU642v4-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.207;entryY=0.067;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ZSlVvcGhu1inLHU642v4-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-41" edge="1" parent="1" source="ZSlVvcGhu1inLHU642v4-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.764;entryY=0.991;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ZSlVvcGhu1inLHU642v4-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-42" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Source Code Management" vertex="1">
+          <mxGeometry height="60" width="120" x="1090" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-45" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Artifacts Repo" vertex="1">
+          <mxGeometry height="60" width="120" x="520" y="1100" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-51" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;Foundations Agent Interface&lt;/h1&gt;&lt;p&gt;The foundations agent interface will manage an interaction and expose foundational content to the user.&amp;nbsp; This have specific instructions and expected outcomes to facilitate the process.&amp;nbsp; Product Discovery and Requirements product product artifacts based on standards for design, Product Design aligns with a design system and build experience an AI Native processes.&amp;nbsp; Product Architecture ensures a consistent architecture foundation and updates based on enhancements.&amp;nbsp; Techincal Design produces detailed techincal design and plans based on the requirements and techincal stack.&amp;nbsp; Development will implement the techincal design, produce build artifacts and tests. Deployment will manage migrations and deployments across environments.&amp;nbsp; OPerations and Security will monitor the client deployed applications&lt;/p&gt;" vertex="1">
+          <mxGeometry height="210" width="470" x="40" y="-200" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-52" parent="1" style="shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#4495D1;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.veeam.2d.agent;pointerEvents=1;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="44.8" width="44.8" x="60" y="48" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-53" parent="1" style="shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#4495D1;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.veeam.2d.agent;pointerEvents=1;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="44.8" width="44.8" x="475.2" y="48" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-54" parent="1" style="shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#4495D1;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.veeam.2d.agent;pointerEvents=1;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="44.8" width="44.8" x="887.6" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-55" parent="1" style="shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#4495D1;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.veeam.2d.agent;pointerEvents=1;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="44.8" width="44.8" x="887.6" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-56" parent="1" style="shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#4495D1;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.veeam.2d.agent;pointerEvents=1;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="44.8" width="44.8" x="887.6" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-57" parent="1" style="shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#4495D1;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.veeam.2d.agent;pointerEvents=1;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="44.8" width="44.8" x="685.2" y="977.6" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-58" parent="1" style="shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#4495D1;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.veeam.2d.agent;pointerEvents=1;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="44.8" width="44.8" x="270" y="985.2" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-59" parent="1" style="shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#4495D1;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.veeam.2d.agent;pointerEvents=1;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="44.8" width="44.8" x="287.6" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-60" parent="1" style="shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#4495D1;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.veeam.2d.agent;pointerEvents=1;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="44.8" width="44.8" x="447.6" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-61" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;Agents&lt;/h1&gt;&lt;p&gt;Agents are just appropriately scoped items in the agent harness to tie components to the domain of focus and ensure rules for expected outcomes.&amp;nbsp; They will use the agent harness foundational application that also uses the graph and hub.&lt;/p&gt;" vertex="1">
+          <mxGeometry height="200" width="400" x="565" y="-200" as="geometry" />
+        </mxCell>
+        <mxCell id="ZSlVvcGhu1inLHU642v4-62" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;Foundations&lt;/h1&gt;&lt;p&gt;Foundations are the applications that make up the core foundation the supports building out the client applications in the software factory.&amp;nbsp; This includes the application interface, agent harness, graph, hub and other foundation components.&lt;/p&gt;" vertex="1">
+          <mxGeometry height="130" width="400" x="40" y="-360" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="HbH4ltT-Fvm54ku7KSij" name="Kubernetes">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="4znpvXizPj--jOWQGuLq-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="360" width="760" x="40" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="4znpvXizPj--jOWQGuLq-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Kubernetes" vertex="1">
+          <mxGeometry height="30" width="60" x="40" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="4znpvXizPj--jOWQGuLq-11" edge="1" parent="1" source="4znpvXizPj--jOWQGuLq-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="4znpvXizPj--jOWQGuLq-10">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="410" y="220" />
+              <mxPoint x="490" y="220" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4znpvXizPj--jOWQGuLq-12" edge="1" parent="1" source="4znpvXizPj--jOWQGuLq-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="4znpvXizPj--jOWQGuLq-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4znpvXizPj--jOWQGuLq-13" edge="1" parent="1" source="4znpvXizPj--jOWQGuLq-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="4znpvXizPj--jOWQGuLq-9">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="410" y="220" />
+              <mxPoint x="670" y="220" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4znpvXizPj--jOWQGuLq-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Foundations Namespace" vertex="1">
+          <mxGeometry height="60" width="640" x="90" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="4znpvXizPj--jOWQGuLq-6" edge="1" parent="1" source="4znpvXizPj--jOWQGuLq-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="4znpvXizPj--jOWQGuLq-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4znpvXizPj--jOWQGuLq-7" edge="1" parent="1" source="4znpvXizPj--jOWQGuLq-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="4znpvXizPj--jOWQGuLq-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4znpvXizPj--jOWQGuLq-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Client Application Namespace" vertex="1">
+          <mxGeometry height="60" width="640" x="90" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="4znpvXizPj--jOWQGuLq-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Client Application Data Namespace" vertex="1">
+          <mxGeometry height="60" width="640" x="90" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="4znpvXizPj--jOWQGuLq-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Bedrock" vertex="1">
+          <mxGeometry height="60" width="120" x="830" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="4znpvXizPj--jOWQGuLq-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="S3" vertex="1">
+          <mxGeometry height="60" width="120" x="610" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="4znpvXizPj--jOWQGuLq-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Other AWS Services" vertex="1">
+          <mxGeometry height="60" width="120" x="430" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="4znpvXizPj--jOWQGuLq-14" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;Kubernetes Structure&lt;/h1&gt;&lt;p&gt;Foundational deployments are in its own foundations namespace that is highly protected and only accessible through interfaces connecting from the client application namespace.&amp;nbsp; Client applications access everything through this interface including aws services.&amp;nbsp; No direct access to AWS services will be allowed other than through the interface.&lt;br&gt;&lt;br&gt;The client applications will be broken into two namespace - one for running products and one for data.&amp;nbsp; that way we can highly secure data storage and access controls from the applications.&lt;/p&gt;" vertex="1">
+          <mxGeometry height="120" width="490" x="40" y="610" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="Ujt2pKM8YcUZmc2hZ4xG" name="Founation Structure">
+    <mxGraphModel dx="1204" dy="905" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="NJcPRn1gGWKq_ZiHccQA-3" edge="1" parent="1" source="NJcPRn1gGWKq_ZiHccQA-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="NJcPRn1gGWKq_ZiHccQA-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="NJcPRn1gGWKq_ZiHccQA-4" connectable="0" parent="NJcPRn1gGWKq_ZiHccQA-3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Can only access appropriate agents built for products.&amp;nbsp; This is based on a label and RBAC scheme that is highly enforced." vertex="1">
+          <mxGeometry relative="1" x="-0.1846" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NJcPRn1gGWKq_ZiHccQA-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Client Applications" vertex="1">
+          <mxGeometry height="160" width="560" x="120" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="NJcPRn1gGWKq_ZiHccQA-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Agent Harness" vertex="1">
+          <mxGeometry height="160" width="560" x="120" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="NJcPRn1gGWKq_ZiHccQA-6" edge="1" parent="1" source="NJcPRn1gGWKq_ZiHccQA-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="NJcPRn1gGWKq_ZiHccQA-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="NJcPRn1gGWKq_ZiHccQA-7" connectable="0" parent="NJcPRn1gGWKq_ZiHccQA-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Can access and run foundational workflows but also test product specific agentic components." vertex="1">
+          <mxGeometry relative="1" x="-0.06" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NJcPRn1gGWKq_ZiHccQA-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Foundational Application" vertex="1">
+          <mxGeometry height="60" width="560" x="120" y="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
